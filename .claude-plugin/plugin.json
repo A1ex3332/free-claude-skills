@@ -1,0 +1,7 @@
+{
+  "name": "reel-hook-check",
+  "description": "Score the first 3 seconds of a Reel, TikTok or Short against 8 points and rewrite the weak parts.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": { "name": "Hipersas" }
+}

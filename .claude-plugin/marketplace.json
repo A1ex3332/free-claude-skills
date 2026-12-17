@@ -1,0 +1,15 @@
+{
+  "name": "hipersas-free-skills",
+  "owner": { "name": "Hipersas" },
+  "metadata": { "description": "Free Claude skills for people who make short videos. Independent shop, not made or endorsed by Anthropic." },
+  "plugins": [
+    {
+      "name": "reel-hook-check",
+      "source": "./",
+      "description": "Score the first 3 seconds of a Reel, TikTok or Short against 8 points and rewrite the weak parts.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["reels", "tiktok", "shorts", "hook", "video"]
+    }
+  ]
+}
